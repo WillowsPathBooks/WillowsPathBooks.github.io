@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Willow's Path | Stories by Thomas</title>
+<meta name="description" content="Author page for Thomas, writing as The Willow's Path. Author of The Hollow Path, a small town ghost story set in Chesaning, Michigan.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #f4f1ea;
+    --ink: #2b2a26;
+    --muted: #6b675d;
+    --willow: #3f6b4f;
+    --willow-dark: #2f5240;
+    --card: #fbfaf6;
+    --line: #ddd7c9;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "Source Sans 3", system-ui, sans-serif;
+    font-size: 18px;
+    line-height: 1.65;
+  }
+  .wrap { max-width: 780px; margin: 0 auto; padding: 0 22px; }
+  header {
+    text-align: center;
+    padding: 64px 0 40px;
+    border-bottom: 1px solid var(--line);
+  }
+  .mark { width: 56px; height: 56px; margin: 0 auto 14px; display: block; }
+  h1, h2, h3 {
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-weight: 700;
+    margin: 0;
+    line-height: 1.15;
+  }
+  h1 { font-size: 2.7rem; }
+  .tagline {
+    margin-top: 8px;
+    color: var(--muted);
+    font-style: italic;
+    font-family: "Cormorant Garamond", Georgia, serif;
+    font-size: 1.35rem;
+  }
+  section { padding: 44px 0; border-bottom: 1px solid var(--line); }
+  section:last-of-type { border-bottom: none; }
+  h2 { font-size: 2rem; margin-bottom: 16px; color: var(--willow-dark); }
+  .book {
+    display: grid;
+    grid-template-columns: 200px 1fr;
+    gap: 30px;
+    align-items: start;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 26px;
+  }
+  /* Simple stand-in cover: fog, rain and distant headlights */
+  .cover {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 2 / 3;
+    border-radius: 4px;
+    overflow: hidden;
+    background:
+      radial-gradient(circle at 42% 70%, rgba(255,240,200,.95) 0 3%, rgba(255,225,160,.35) 6%, transparent 16%),
+      radial-gradient(circle at 58% 70%, rgba(255,240,200,.95) 0 3%, rgba(255,225,160,.35) 6%, transparent 16%),
+      radial-gradient(ellipse at 50% 78%, rgba(220,215,190,.35), transparent 55%),
+      linear-gradient(180deg, #1c2620 0%, #2d3a33 45%, #47524b 75%, #2a312c 100%);
+    color: #efe9da;
+    box-shadow: 0 8px 22px rgba(0,0,0,.25);
+    text-align: center;
+    font-family: "Cormorant Garamond", Georgia, serif;
+  }
+  .cover .t { position: absolute; top: 9%; left: 0; right: 0; font-size: 1.55rem; font-weight: 700; letter-spacing: .03em; line-height: 1.05; }
+  .cover .s { position: absolute; top: 33%; left: 10%; right: 10%; font-size: .85rem; font-style: italic; opacity: .85; }
+  .cover .a { position: absolute; bottom: 6%; left: 0; right: 0; font-size: 1rem; letter-spacing: .3em; }
+  .book h3 { font-size: 1.9rem; margin-bottom: 4px; }
+  .formats { color: var(--muted); font-size: .95rem; margin-bottom: 14px; }
+  .blurb p { margin: 0 0 12px; }
+  .blurb .beat { font-family: "Cormorant Garamond", Georgia, serif; font-weight: 700; font-size: 1.3rem; letter-spacing: .08em; }
+  .btn {
+    display: inline-block;
+    margin-top: 8px;
+    background: var(--willow);
+    color: #fff;
+    text-decoration: none;
+    padding: 11px 22px;
+    border-radius: 999px;
+    font-weight: 600;
+  }
+  .btn:hover { background: var(--willow-dark); }
+  .contact a { color: var(--willow-dark); font-weight: 600; }
+  footer { text-align: center; color: var(--muted); font-size: .9rem; padding: 28px 0 48px; }
+  @media (max-width: 600px) {
+    h1 { font-size: 2.2rem; }
+    .book { grid-template-columns: 1fr; padding: 20px; }
+    .cover { max-width: 220px; margin: 0 auto 6px; }
+  }
+</style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 38V18" stroke="#3f6b4f" stroke-width="2.4" stroke-linecap="round"/><path d="M20 18c-6-2-11 2-13 10M20 18c6-2 11 2 13 10M20 16c-3-5-9-5-12-1M20 16c3-5 9-5 12-1M20 14c0-5-3-9-1-12" stroke="#3f6b4f" stroke-width="1.8" fill="none" stroke-linecap="round"/></svg>
+      <h1>The Willow's Path</h1>
+      <div class="tagline">Stories by Thomas</div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section id="about">
+      <h2>About</h2>
+      <p>I'm Thomas, and I write as The Willow's Path. I'm a Michigan guy through and through, and my stories grow out of the small towns, back roads and rivers I know best.</p>
+      <p>What I write is a little fun, a little whimsical, a little dark and a lot nostalgic, with plenty of sarcasm along the way. I don't have a fancy writing degree. I have a lot of life behind me and more ideas than I know what to do with.</p>
+      <p>The Hollow Path is my first novel.</p>
+    </section>
+
+    <section id="books">
+      <h2>Books</h2>
+      <div class="book">
+        <div class="cover" role="img" aria-label="The Hollow Path cover">
+          <div class="t">THE<br>HOLLOW<br>PATH</div>
+          <div class="s">Some things were buried for a reason.</div>
+          <div class="a">THOMAS</div>
+        </div>
+        <div>
+          <h3>The Hollow Path</h3>
+          <div class="formats">Hardcover · Paperback · Kindle</div>
+          <div class="blurb">
+            <p>Bree Sparr is nineteen, and she likes her life quiet. She spends her days in the back of the Museum of Culture, an old stone church on Broad Street in Chesaning, Michigan, cataloging the town's forgotten odds and ends for a curator who knits through every crisis and calls everybody "hun."</p>
+            <p>Then a rusted, blood red F250 nearly runs her off the road on her way into work. By that afternoon there's a man in a ball cap staring at her from across the street, and one word painted across her windshield in bright orange.</p>
+            <p class="beat">LEAVE.</p>
+            <p>Back in 1846, the people of this little town did something terrible under the old maple beside that church. Then they buried what was left and built right on top of it. They hoped that would be the end of it.</p>
+            <p>It wasn't.</p>
+          </div>
+          <a class="btn" href="https://www.amazon.com/s?k=The+Hollow+Path+Thomas&i=stripbooks" target="_blank" rel="noopener">Find it on Amazon</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <h2>Contact</h2>
+      <p>Questions, feedback, or just want to say hi? Email me at <a href="mailto:timerpsudad@gmail.com">timerpsudad@gmail.com</a>.</p>
+    </section>
+  </main>
+
+  <footer>© 2026 The Willow's Path</footer>
+</body>
+</html>
