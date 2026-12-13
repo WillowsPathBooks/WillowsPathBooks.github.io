@@ -61,26 +61,15 @@
     border-radius: 10px;
     padding: 26px;
   }
-  /* Simple stand-in cover: fog, rain and distant headlights */
+  /* Book cover */
   .cover {
-    position: relative;
+    display: block;
     width: 100%;
-    aspect-ratio: 2 / 3;
+    height: auto;
+    aspect-ratio: 5 / 8;
     border-radius: 4px;
-    overflow: hidden;
-    background:
-      radial-gradient(circle at 42% 70%, rgba(255,240,200,.95) 0 3%, rgba(255,225,160,.35) 6%, transparent 16%),
-      radial-gradient(circle at 58% 70%, rgba(255,240,200,.95) 0 3%, rgba(255,225,160,.35) 6%, transparent 16%),
-      radial-gradient(ellipse at 50% 78%, rgba(220,215,190,.35), transparent 55%),
-      linear-gradient(180deg, #1c2620 0%, #2d3a33 45%, #47524b 75%, #2a312c 100%);
-    color: #efe9da;
     box-shadow: 0 8px 22px rgba(0,0,0,.25);
-    text-align: center;
-    font-family: "Cormorant Garamond", Georgia, serif;
   }
-  .cover .t { position: absolute; top: 9%; left: 0; right: 0; font-size: 1.55rem; font-weight: 700; letter-spacing: .03em; line-height: 1.05; }
-  .cover .s { position: absolute; top: 33%; left: 10%; right: 10%; font-size: .85rem; font-style: italic; opacity: .85; }
-  .cover .a { position: absolute; bottom: 6%; left: 0; right: 0; font-size: 1rem; letter-spacing: .3em; }
   .book h3 { font-size: 1.9rem; margin-bottom: 4px; }
   .formats { color: var(--muted); font-size: .95rem; margin-bottom: 14px; }
   .blurb p { margin: 0 0 12px; }
@@ -127,11 +116,7 @@
     <section id="books">
       <h2>Books</h2>
       <div class="book">
-        <div class="cover" role="img" aria-label="The Hollow Path cover">
-          <div class="t">THE<br>HOLLOW<br>PATH</div>
-          <div class="s">Some things were buried for a reason.</div>
-          <div class="a">THOMAS</div>
-        </div>
+        <img class="cover" src="hollow-path-cover.jpg" alt="The Hollow Path by Thomas, book cover" width="1189" height="1902">
         <div>
           <h3>The Hollow Path</h3>
           <div class="formats">Hardcover · Paperback · Kindle</div>
